@@ -3,9 +3,9 @@ plugins {
   id 'jacoco'
   id 'idea'
   id 'io.spring.dependency-management' version '1.1.7'
-  id 'org.springframework.boot' version '4.1.1'
-  id 'com.github.ben-manes.versions' version '0.61.0'
-  id 'org.sonarqube' version '7.5.0.8588'
+  id 'org.springframework.boot' version '4.1.2'
+  id 'com.github.ben-manes.versions' version '0.67.0'
+  id 'org.sonarqube' version '7.6.0.18749'
   id 'org.owasp.dependencycheck' version '13.0.0'
   /*
     Applies analysis tools including checkstyle and OWASP Dependency checker.
@@ -65,7 +65,7 @@ idea {
 
 checkstyle {
   maxWarnings = 0
-  toolVersion = '14.1.0'
+  toolVersion = '14.5.0'
 }
 
 configurations {
@@ -180,13 +180,13 @@ repositories {
 }
 
 def versions = [
-  cucumber      : '7.34.7',
+  cucumber      : '7.34.9',
   fortify       : '1.4.10',
   log4J         : '2.26.1',
-  logback       : '1.6.3',
+  logback       : '1.6.8',
   lombok        : '1.18.48',
-  restAssured   : '6.0.1',
-  serviceAuthClient: '6.1.0',
+  restAssured   : '6.3.0',
+  serviceAuthClient: '6.1.2',
   wiremock      : '3.13.2'
 ]
 
