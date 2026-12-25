@@ -187,7 +187,7 @@ def versions = [
   lombok        : '1.18.48',
   restAssured   : '6.3.0',
   serviceAuthClient: '6.1.2',
-  wiremock      : '3.13.2'
+  wiremock      : '3.13.3'
 ]
 
 configurations.configureEach {
